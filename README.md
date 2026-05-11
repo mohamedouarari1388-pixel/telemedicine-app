@@ -1,6 +1,6 @@
 # 🏥 TéléMéd — Plateforme de Télémédecine & Suivi Patient
 
-> **Projet de Fin d'Études (PFE) — Module Gestion de Projets Informatiques**
+> **Projet — Module Gestion de Projets Informatiques**
 
 Application médicale complète avec prise de RDV en ligne, consultations vidéo (Jitsi), dossier médical électronique, ordonnances numériques PDF, rappels de médicaments et tableau de bord médecin.
 
@@ -218,7 +218,7 @@ Documentation complète : **http://localhost:8000/docs**
 
 ---
 
-## 👥 Répartition du travail (PFE)
+## 👥 Répartition du travail
 
 | Personne | Responsabilité | Fichiers |
 |----------|----------------|----------|
