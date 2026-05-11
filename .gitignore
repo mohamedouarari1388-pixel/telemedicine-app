@@ -1,0 +1,39 @@
+# =====================
+# Python (backend)
+# =====================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# virtual environments (si tu en as un plus tard)
+venv/
+env/
+
+# =====================
+# Node / Vue (frontend)
+# =====================
+node_modules/
+dist/
+
+# =====================
+# Environment variables
+# =====================
+.env
+
+# =====================
+# Logs
+# =====================
+*.log
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# IDE (VS Code)
+# =====================
+.vscode/
+.idea/
